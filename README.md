@@ -3,13 +3,13 @@
   <img src="https://c.termai.cc/i103/575M2Uw.jpg" width="100%" alt="banner"/>
 </div>
 
-<!-- TÍTULO -->
+<!-- TITLE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=C9A84C&center=true&vCenter=true&width=600&lines=Desenvolvedor+de+Bots+para+WhatsApp;Forjado+em+Baileys%2C+temperado+em+Rust.;Que+seu+socket+nunca+se+feche." alt="Desenvolvedor de Bots para WhatsApp"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=C9A84C&center=true&vCenter=true&width=600&lines=WhatsApp+Bot+Developer;Forged+in+Baileys%2C+tempered+in+Rust.;May+your+socket+never+close." alt="WhatsApp Bot Developer"/>
 </div>
 
 <div align="center">
-  <sub><b>🇧🇷 Português</b> · <a href="https://github.com/notsnk7">🇺🇸 English</a></sub>
+  <sub><a href="https://github.com/notsnk7">🇧🇷 Português</a> · <b>🇺🇸 English</b></sub>
 </div>
 
 <br/>
@@ -24,34 +24,34 @@
 
 <div align="center">
 
-![Visualizações do perfil](https://komarev.com/ghpvc/?username=notsnk7&style=flat-square&color=c9a84c&label=VISUALIZAÇÕES+DO+PERFIL)
+![Profile Views](https://komarev.com/ghpvc/?username=notsnk7&style=flat-square&color=c9a84c&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-**Desenvolvedor de Bots para WhatsApp · Full-Stack**
+**WhatsApp Bot Developer · Full-Stack**
 
-> *"Nascido do Baileys, forjado em Rust, desfeito pelo protocolo."*
+> *"Born of Baileys, forged in Rust, undone by the protocol."*
 
-<img align="right" width="200" src="https://c.termai.cc/i189/p4MDj8.jpg" alt="personagem"/>
+<img align="right" width="200" src="https://c.termai.cc/i189/p4MDj8.jpg" alt="character"/>
 
-Desenvolvo **bots para WhatsApp** em **Node.js** e **Rust**, escrevo as bibliotecas que os fazem funcionar (incluindo minha própria versão do **Baileys**) e cuido de toda a infraestrutura que os mantém vivos: **hospedagem, painéis e APIs**.
+I build **WhatsApp bots** in **Node.js** and **Rust**, write the libraries they run on (including my own **Baileys**) and take care of the infrastructure that keeps them alive: **hosting, panels and APIs**.
 
-Também trabalho com **Discord**, **SQLite**, **Linux** e **GitHub Actions**.
+I also work with **Discord**, **SQLite**, **Linux** and **GitHub Actions**.
 
-◈ **Classe** → Desenvolvedor de Bots · Full-Stack<br/>
-◈ **Origem** → Brasil 🇧🇷<br/>
-◈ **Guilda** → Hyugan<br/>
-◈ **Forja** → Node.js / Rust<br/>
-◈ **Juramento** → Código sem comentários<br/>
-◈ **Estado** → Online. Nenhum bot permanece offline.
+◈ **Class** → Bot Developer · Full-Stack<br/>
+◈ **Origin** → Brazil 🇧🇷<br/>
+◈ **Guild** → Hyugan<br/>
+◈ **Build** → Node.js / Rust<br/>
+◈ **Covenant** → Zero comments in code<br/>
+◈ **Status** → Online. No bot stays down.
 
 <br clear="right"/>
 
 ---
 
-## Tecnologias
+## Technologies
 
 <div align="center">
 
@@ -73,44 +73,44 @@ Também trabalho com **Discord**, **SQLite**, **Linux** e **GitHub Actions**.
 
 ---
 
-## Estatísticas
+## Statistics
 
 <div align="center">
 
-<img src="assets/stats/streak-en.svg" alt="Sequência de contribuições"/>
+<img src="assets/stats/streak-en.svg" alt="Contribution streak"/>
 
-<img src="assets/stats/stats-en.svg" width="400" alt="Estatísticas do GitHub"/>
-<img src="assets/stats/langs-en.svg" width="400" alt="Linguagens mais utilizadas"/>
+<img src="assets/stats/stats-en.svg" width="400" alt="GitHub stats"/>
+<img src="assets/stats/langs-en.svg" width="400" alt="Most used languages"/>
 
 </div>
 
 ---
 
-## 📜 Gráfico de Contribuições
+## 📜 Contribution Graph
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/notsnk7/notsnk7/main/assets/stats/snake-light.svg"/>
-  <img src="https://raw.githubusercontent.com/notsnk7/notsnk7/main/assets/stats/snake-dark.svg" width="100%" alt="Gráfico de contribuições"/>
+  <img src="https://raw.githubusercontent.com/notsnk7/notsnk7/main/assets/stats/snake-dark.svg" width="100%" alt="Contribution graph"/>
 </picture>
 
 </div>
 
 ---
 
-## 🕯️ Fogueiras Acesas — Projetos
+## 🕯️ Bonfires Lit — Projects
 
-| Projeto | Descrição | Estado |
+| Project | Description | Status |
 |:---|:---|:---:|
-| ◈&nbsp;**dc‑nect** | Biblioteca para Discord no estilo Baileys, com núcleo em Rust | 🔄 Em desenvolvimento |
-| ◈&nbsp;**Akira** | Bot para WhatsApp em Rust, utilizando whatsapp-rust: código de pareamento, plugins, eval, agendador e um RPG com temática medieval | 🟢 Online |
-| ◈&nbsp;**Haimiya** | Bot para WhatsApp em Node.js (ESM): múltiplos downloads, agendador, anti-link, eventos de grupo e jogos | 🟢 Online |
+| ◈&nbsp;**dc‑nect** | Discord library in the Baileys style, with a Rust core | 🔄 In progress |
+| ◈&nbsp;**Akira** | Rust WhatsApp bot on whatsapp-rust: pairing code, plugins, eval, scheduler and a gold RPG | 🟢 Online |
+| ◈&nbsp;**Haimiya** | Node.js (ESM) WhatsApp bot: multi-downloader, scheduler, anti-link, group events and games | 🟢 Online |
 
 ---
 
 <div align="center">
 
-*† Que seu socket nunca se feche †*
+*† May your socket never close †*
 
 </div>
